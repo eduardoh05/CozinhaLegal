@@ -1,0 +1,90 @@
+{
+    "Session": "default",
+    "Sessions": {
+        "default": {
+            "SessionData": {
+                "2_1920x1080_1920x1080": {
+                    "DockWidgets": {
+                        "FloatingWidgetOrder": [
+                        ],
+                        "OpenWindows": {
+                            "00ProjectOverviewWidget": {
+                                "height": 416,
+                                "width": 251
+                            },
+                            "01EntityFilter": {
+                                "height": 441,
+                                "width": 251
+                            },
+                            "02ProjectMetricsWidget_0": {
+                                "height": 122,
+                                "width": 816
+                            },
+                            "03InfoBrowserWidget_0": {
+                                "height": 494,
+                                "width": 278
+                            },
+                            "04Locator": {
+                                "height": 122,
+                                "width": 814
+                            }
+                        },
+                        "TabGroupFrontWidgets": [
+                            "ProjectOverviewWidget"
+                        ]
+                    },
+                    "EntityFilter": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                            "ProjectOverviewWidget"
+                        ]
+                    },
+                    "InfoBrowserWidget_0": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "Locator": {
+                        "Dock Area": 8,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "ProjectMetricsWidget_0": {
+                        "Dock Area": 8,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                        ]
+                    },
+                    "ProjectOverviewWidget": {
+                        "Dock Area": 1,
+                        "Dock In Drawer Mode": false,
+                        "Dock Is Floating": false,
+                        "Dock Tab Group": [
+                            "EntityFilter"
+                        ]
+                    }
+                },
+                "EntityFilter": {
+                    "LastEntityFilterUsed": "All Entities"
+                },
+                "LastAccessedPid": "5527",
+                "MiscSaveStates": {
+                    "entitySelected": "@lapp.config.globalProperties.$axios@kw14app.config.globalproperties.$axios1@f./main.js",
+                    "projectOverviewCharts": "true",
+                    "projectOverviewChartsSelected": "true"
+                },
+                "ProjectMetricsBrowser": {
+                    "Overwrite": false,
+                    "SaveDirectory": "."
+                }
+            }
+        }
+    }
+}

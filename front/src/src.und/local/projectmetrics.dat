@@ -1,0 +1,20 @@
+{
+    "fileMetrics": "file,Code Lines\nsrc/router/router.js,71\nsrc/plugins/axios.js,9\nsrc/features/landing/models/LandingPageModel.js,3\nsrc/features/recipePage/viewmodels/recipeEditPageViewModels.js,47\nsrc/main.js,11\nsrc/styles/global.css,0\nsrc/features/landing/viewmodels/LandingPageViewModel.js,58\nsrc/features/recipeFav/models/FavoriteModel.js,59\nsrc/plugins/globalComponents.js,18\nsrc/features/recipeList/models/Recipe.js,12\nsrc/features/recipeAdd/models/RecipeAdd.js,47\nsrc/features/recipeAdd/viewmodels/RecipeAddViewModel.js,105\nsrc/features/cadastro/viewmodels/CadastroViewModels.js,42\nsrc/features/recipeFav/utils/mockAPI.js,44\nsrc/utils/AuthService.js,23\nsrc/features/recipeList/viewmodels/RecipeListViewModel.js,54\nsrc/features/recipePage/models/recipePageModels.js,31\nsrc/features/recipeFav/viewmodels/FavoriteViewModel.js,49\nsrc/features/cadastro/models/CadastroModel.js,7\nsrc/features/recipePage/viewmodels/recipePageViewModels.js,12\nsrc/services/ImageService.js,68",
+    "funcTop10": "function,cyclomatic\nuseRecipeAddViewModel.submitForm,10\nCadastroViewModels.handleSubmit,5\n(unnamed_object).methods.handleLogin,5\nImageService.getValidationErrorMessage,5\nImageService.validateImageFile,5\nRecipe.getRecipe,4\nRecipe.toFormData,3\nuseRecipeAddViewModel.handleImageUpload,3\nuseFavoriteViewModel.toggleFavorite,3\n(unnamed_object).saveRecipe,3\n(unnamed_function_1),3\nImageService.getImageWithFallback,3\nImageService.imageExists,3",
+    "languages": "Web",
+    "metricsVersion": 3,
+    "parsetime": 1764029051,
+    "summaryMetric/CountAnalysisError": 0,
+    "summaryMetric/CountAnalysisWarning": 0,
+    "summaryMetric/CountDeclClass": 7,
+    "summaryMetric/CountDeclFile": 21,
+    "summaryMetric/CountDeclFunction": 72,
+    "summaryMetric/CountLine": 993,
+    "summaryMetric/CountLineBlank": 108,
+    "summaryMetric/CountLineCode": 770,
+    "summaryMetric/CountLineComment": 118,
+    "summaryMetric/CountStmtDecl": 179,
+    "summaryMetric/CountStmtExe": 328,
+    "summaryMetric/RatioCommentToCode": 0.15,
+    "summaryMetrics": "Name,Value\nClasses,7\nFiles,21\nFunctions,72\nLines,993\nBlank Lines,108\nCode Lines,770\nComment Lines,118\nDeclarative Statements,179\nExecutable Statements,328\nComment to Code Ratio,0.15\n"
+}
